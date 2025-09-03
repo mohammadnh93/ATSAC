@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang=""> 
+ <head> 
+  <title>University of Engineering &amp; Technology, Peshawar, Pakistan</title> 
+  <link rel="shortcut icon" type="image/x-icon" href="images/mono.ico"> 
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"> 
+  <link href="layout/styles/layout.css" rel="stylesheet" type="text/css" media="all"> 
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous"> 
+  <link href="layout/styles/main.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="layout/styles/mediaqueries.css" rel="stylesheet" type="text/css" media="all"> <!--[if lt IE 9]>
+<link href="layout/styles/ie/ie8.css" rel="stylesheet" type="text/css" media="all">
+<script src="layout/scripts/ie/css3-mediaqueries.min.js"></script>
+<script src="layout/scripts/ie/html5shiv.min.js"></script>
+<![endif]--> <!-- Slider --> 
+  <link href="layout/scripts/responsiveslides.js-v1.53/responsiveslides.css" rel="stylesheet" type="text/css" media="all"> 
+ </head> 
+ <body id="top"> 
+  <div class="wrapper row1"> 
+   <header id="header" class="hoc clear"> <!-- #################################################################################### --> 
+    <div align="right"> 
+     <div class="footer-social-links"> <!-- #########
+
+<a href="scholarships&awards.php"><b>Scholarships</b>
+<span class="screen-reader-text">&nbsp;|&nbsp;</span>
+</a>
+##### --> <a href="https://www.facebook.com/UETPeshawarOfficial/" target="_blank" title="Facebook"> <i class="fab fa-facebook"></i> <span class="screen-reader-text">&nbsp;|&nbsp;</span> </a> <a href="https://www.linkedin.com/school/uetpeshawarofficial" target="_blank" title="Linkedin"> <i class="fab fa-linkedin"></i> <span class="screen-reader-text">&nbsp;|&nbsp;</span> </a> <a href="https://twitter.com/TheUETPeshawar?s=08" target="_blank" title="twitter"> <i class="fab fa-twitter"></i> <span class="screen-reader-text">&nbsp;|&nbsp;</span> </a> <a href="https://www.instagram.com/p/Bru3yyOBK7Z/?utm_source=ig_share_sheet&amp;igshid=2c2amj8yaev" target="_blank" title="Instagram"> <i class="fab fa-instagram"></i> <span class="screen-reader-text">&nbsp;|&nbsp;</span> </a> <a href="http://mail.google.com/a/uetpeshawar.edu.pk" target="_blank" title="Email"> <i class="fas fa-envelope"></i> </a>   
+     </div> 
+    </div> 
+    <div id="logo" class="fl_left"> 
+     <img src="images/banner.jpg" align="left"> 
+    </div> <!--
+<div id="header-contact">
+      
+<div align="right">
+          <a href="#">info@uetpeshawar.edu.pk</a> &nbsp; | &nbsp;  +92-91-9216796-8
+</div>
+      </ul>
+    </div>    
+-----> <!-- ################################################################# --> 
+   </header> 
+  </div> 
+  <div class="wrapper row2"> 
+   <nav id="mainav" class="hoc clear"> <!-- ################################################################################################ --> 
+    <ul class="clear"> 
+     <li class="active"><a href="index.php">&nbsp;&nbsp;<i class="fas fa-home"></i></a></li> <!-- #################
+<li><a href="aboutuet.php">About UET</a></li>
+      
+######### --> 
+     <li><a class="drop" href="#" title="About UET">About</a> 
+      <ul> 
+       <li><a href="vision-mission.php" title="Vision and Mission"> Vision and Mission</a></li> 
+       <li><a href="statutes&amp;rules.php" title="Statutes &amp; Rules"> Statutes &amp; Rules</a></li> 
+       <li><a href="vcwelcome.php" title="Message From VC">Message From VC</a></li> 
+       <li><a href="aboutuet.php" title="Overview">Overview</a></li> 
+      </ul> </li>
+     <li><a class="drop" href="#">Academics</a> 
+      <ul> 
+       <li><a href="facultyece.php" title="Faculty of Electrical &amp; Computer Engineering"> Faculty of Electrical &amp; Computer Engg.</a></li> 
+       <li><a href="facultymcie.php" title="Faculty of Mechanical, Chemical &amp; Industrial Engineering">Faculty of Mechanical, Chemical &amp; Industrial Engineering </a></li> 
+       <li><a href="facultycame.php" title="Faculty of Civil, Agricultural &amp; Mining Engineering">Faculty of Civil, Agricultural &amp; Mining Engg. </a></li> 
+       <li><a href="facultyaah.php" title="Faculty of Architecture, Allied Sciences &amp; Humanities">Faculty of Architecture, Allied Sciences <br> &amp; Humanities </a></li> 
+      </ul> </li> 
+     <li><a class="drop" href="#" title="Centers">Centers</a> 
+      <ul> 
+       <li><a href="http://uspcase.uetpeshawar.edu.pk" title="US-Pakistan Center for Advanced Studies in Energy" target="_blank"> USPCASE </a></li> 
+       <li><a href="cdc.php" title="Career Development Center" target="_blank"> CDC</a></li> 
+       <li><a href="cec/index.html" title="Continuing Engineering Education Center" target="_blank"> CEEC </a></li> 
+       <li><a href="cisnr/index.html" title="Center of Intelligent Systems and Networks Research" target="_blank"> CISNR </a></li> 
+       <li><a href="eec.php" title="Earthquake Engineering Center"> EEC </a></li> 
+       <li><a href="emnet/emnet.htm" title="Em Nets" target="_blank"> Em Nets</a></li> 
+       <li><a href="itc.php" title="IT Center"> IT Center</a></li> 
+       <li><a href="https://www.facebook.com/NIUIP" title="National Institute Of Urban Infrastructure Planning" target="_blank"> NIUIP </a></li> 
+       <li><a href="oric/index.php" title="Office of Research Innovation &amp; Commercialization" target="_blank"> ORIC</a></li> 
+       <li><a href="STAMP/index.html" title="Scalable Transmission of Adaptive Multimedia based on P2P" target="_blank"> STAMP</a></li> 
+       <li><a href="tic/tic.html" title="Technology Incubation Center" target="_blank"> TIC</a></li> 
+       <li><a href="ncbc/index.html" title="National Center for Big Data and Cloud Computing" target="_blank">NCBC</a></li> 
+       <li><a href="haina.php" title="Huawei Authorized Information and Network Academy" target="_blank">HAINA</a></li> 
+      </ul> </li> 
+     <li><a class="drop" href="#" title="Admissions">Admission</a> 
+      <ul> 
+       <li><a href="http://www.enggentrancetest.pk/uet/" title="Undergraduate" target="_blank">Undergraduate</a></li> 
+       <li><a href="https://uetpeshawar.edu.pk/dpgs/index.php" title="Postgraduate" target="_blank">Postgraduate</a></li> 
+       <li><a href="/prospectus/UG Prospectus 2021-22 (Final).pdf" title="Undergraduate Prospectus 2021-22" target="_blank">Prospectus Undergraduate</a></li> 
+       <li><a href="prospectus/PG Prospectus 2021-22.pdf" title="Postgraduate Prospectus 2020-21" target="_blank">Prospectus Postgraduate</a></li> 
+      </ul> </li> 
+     <li><a class="drop" href="#" title="Campuses">Campuses</a> 
+      <ul> 
+       <li><a href="abbottabad.php" title="Abbottabad Campus">Abbottabad</a></li> 
+       <li><a href="bannu.php" title="Bannu Campus">Bannu</a></li> 
+       <li><a href="jalozai.php" title="Jalozai Campus">Jalozai</a></li> 
+       <li><a href="kohat.php" title="Kohat Campus">Kohat</a></li> 
+      </ul> </li> 
+     <li><a class="drop" href="#" title="Campus Management Solution">CMS</a> 
+      <ul> 
+       <li><a href="http://cms.nwfpuet.edu.pk/" title="CMS Login" target="_blank">CMS Login</a></li> 
+       <li><a href="cms/index.html" title="CMS User Guide/video's" target="_blank"> CMS User Guide</a></li> 
+       <li><a href="online_class.php" title="Online Classes Helping Material" target="_blank">Online Classes Helping Material</a></li> 
+      </ul> </li>
+     <li><a href="qec/index.htm" title="Quality Enhancement Cell" target="_blank">QEC</a></li> 
+     <li><a href="oric/index.php" title="Office of Research, Innovation &amp; Commercialization" target="_blank">ORIC</a></li> 
+     <li><a href="cdc.php" title="Career Development Center" target="_blank">CDC</a></li> 
+     <li><a class="drop" href="#" title="Alumni">Alumni</a> 
+      <ul> 
+       <li><a href="http://bit.ly/UETP-Alumni-Registration" title="Registration" target="_blank">Registration</a></li> 
+       <li><a href="#" title="Donation">Donation</a></li> 
+      </ul> </li> 
+     <li><a href="downloads.php" title="Downloads">Download</a></li> 
+     <li><a href="contactus.php" title="Contacts">Contacts</a></li> 
+    </ul>  <!-- ################################################################################################ --> 
+   </nav> 
+  </div> 
+  <style type="text/css">
+#mask {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 9000;
+  background-color: #9C9B9A;
+  display: none;
+}
+
+#boxes .window {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 580px;
+  height: 430px;
+  display: none;
+  z-index: 9999;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+#boxes #dialog {
+  width: 580px;
+  height: 390px;
+  padding: 0px;
+  background-color: #ffffff;
+  font-weight:bold;
+ 
+  font-size: 15pt;
+}
+
+#popupfoot {
+	
+  font-size: 13pt;
+  position: absolute;
+  bottom: 0px;
+  font-weight:bold;
+  width: 200px;
+  left: 140px;
+
+}
+
+
+</style> 
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.min.js"></script> 
+  <div id="boxes"> 
+   <div id="dialog" class="window"> 
+    <p align="center"> <span class="product-home-image" style="font-size:20px; color:#ff0000; font-weight:bold;"> All Students are informed to bring their Vaccination Card on 1st Nov. 2021</span> <br> </p>
+    <p align="center"> <a href="news/semester_fee_fall21_extension.jpg" usp="sharing&quot;target=&quot;_blank&quot;"> Due Date Extension For Semester Dues Fall-2021 </a></p> 
+    <p align="center"> <a href="news/GDC Admission Notice 22-10-2021.jpg" usp="sharing&quot;target=&quot;_blank&quot;">GDC Admission Notice <img src="images/new1.gif"> </a></p> 
+    <p align="center"> <a href="Fall-2021.php" usp="sharing&quot;target=&quot;_blank&quot;"> Semester Fee Slips for Fall 2021 <img src="images/new1.gif"> </a></p> 
+    <p align="center"> <a href="jobs/Technical Staff Required Dr. Nasruminallah 13-10-2021.jpg" usp="sharing&quot;target=&quot;_blank&quot;"> Technical Staff Required <img src="images/new1.gif"> </a></p> 
+    <p align="center"> <a href="news/Notice-for-Scholarship-Payment.pdf" target="_blank"> Notice for Ehsaas and HEC Needs Based Scholarship Payment <img src="images/new1.gif"> </a></p> 
+    <p align="center"> <a href="news/Re-Admission (Sefl) 01-10-2021.jpg" usp="sharing&quot;target=&quot;_blank&quot;"> Re-Admission Academic session (2021-22)<img src="images/new1.gif"> </a></p> <!-- ####################################################################################
+
+<p align="center">
+<a href="Spring-2021.php"target="_blank">
+Fee Slips Spring 2021  <img src="images/new1.gif"> </a></p>
+
+<p align="center">
+<a href="news/usaidwebsite.jpg"usp=sharing"target="_blank">USAID Scholarship Program<img src="images/new1.gif"> </a></p>
+
+
+<p align="center">
+<a href="news/Extension in online registration 17-07-2021.jpg"target="_blank">Extension in Entrance Test 2021 online Registration   -    <a href="http://enggentrancetest.pk/"target="_blank">Apply Online
+ <img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="news/alumni.jpeg"usp=sharing"target="_blank"> ALUMNI Schaloarship Program<img src="images/new1.gif"> </a></p>
+
+
+<p align="center">
+<a href="news/Final_Year_Ehsaas.pdf"usp=sharing"target="_blank"> Final Year  EHSAAS Scholarship<img src="images/new1.gif"> </a></p>
+
+<p align="center">
+<a href="news/Re-registration.pdf"target="_blank">
+Notification of Course Re-Registration for Spring 2021(Last Date: April 9,2021) <img src="images/new1.gif"> </a></p>
+
+
+<p align="center">
+<a href="/scholarships/Professional Edu. Foundation Scholarship 4 Feb.jpg"target="_blank">Professional Edu. Foundation Scholarship Meeting on 4th Feb 2021 <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="online_class.php"target="_blank">Helping Materials for Online Classes <img src="images/new1.gif"></a></p>
+<p align="center">
+<a href="/scholarships/Shortlisting_Students_for_EHSAAS_Scholarship.jpg"target="_blank">Shortlisting of Students for EHSAAS Scholarship </a></p>
+
+<p align="center">
+<a href="/jobs/Positions Vacant ERP 01-01-2021.jpg"target="_blank">Positions Vacant<img src="images/new1.gif"> </a>  
+<a href="http://erp.uetpeshawar.edu.pk:8069/recruitment/advertisement/details/positions-vacant-11"target="_blank">Apply Online<img src="images/new1.gif"> </a>
+
+</p>
+
+
+<p align="center">
+<a href="https://drive.google.com/drive/folders/1VGLHQ03eId_-HGGfRC_jl2Itqka7SdRV?usp=sharing"target="_blank">Merit Lists for various Positions <img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/notificationforlabs.jpg"target="_blank">Notification For Labs of 2nd, 4th, 6th Semesters
+</a></p>
+
+<p align="center">
+<a href="news/guideline_summer_2020.pdf"target="_blank">Guideline for Re-Registration Summer 2020 <img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="news/Summer_2020_Re-Registration.jpg"target="_blank">Summer 2020 Re-Registration <img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="https://www.uetpeshawar.edu.pk/sp-20-finalterm.php"target="_blank">Date sheet of Online Final Term Exam Spring-2020 <img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/students.pdf"target="_blank"> List of Students who have not submitted Deed of Agreement for EHSAAS Scholarship <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="https://events.hec.gov.pk/event/microsoft-certifications-msia-2020-microsoft-certifications-from-home-platform/"target="_blank"> Exams of Microsoft MOS and MTA free for students (Registration Start from July 28,2020) <img src="images/new1.gif"></a></p>
+
+
+
+ 
+
+<p align="center">
+<a href="news/notification.pdf"target="_blank">Guidelines to Conduct Online PREC Meetings, REC Meetings and MS/PhD Defense Examiniation <img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="news/Notice_Spring_2020.jpg"target="_blank">Due Date Extension for Semester Dues (Spring-2020) till August 13 ,2020 <img src="images/new1.gif"></a></p>
+
+
+
+
+<p align="center">
+<a href="online_class.php"target="_blank">Helping Material for Teachers/Students for Online Classes<img src="images/new1.gif"></a></
+
+
+
+<p align="center">
+<a href="https://www.uetpeshawar.edu.pk/sp-20-finalterm.php"target="_blank">Date sheet of Online Mid Term Exam Spring-2020 <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="news/ehsaas.pdf"target="_blank">Guidelines for EHSAAS Scholarship Program  <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="news/NameofAwardeesofEhsaasScholarshipProgram.pdf"target="_blank">Name of Awardees of EHSAAS Scholarship Program </a></p>
+<p align="center">
+<a href="news/StudentDeedOfAgreement.pdf"target="_blank">Student Deed of Agreement for EHSAAS Scholarship Program <img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="Spring-2020.php">Download Semester Fee Slip's Spring-2020 
+<img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/clarification.pdf"target="_blank">Online Classes in UET are going on as per schedule and Exams will be held as announced schedule <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="https://www.uetpeshawar.edu.pk/sp-20-midterm.php"target="_blank">Date sheet of Online Mid Term Exam Spring-2020 <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="https://www.uetpeshawar.edu.pk/result_fall19.php"target="_blank">Fall-19 Result <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="http://enggentrancetest.pk/rechecking/"target="_blank">Online Papers Rechecking Form (Fall-19)<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="https://www.uetpeshawar.edu.pk/result_fall19.php"target="_blank">Fall-19 Result <img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="http://enggentrancetest.pk/rechecking/"target="_blank">Online Papers Rechecking Form (Fall-19)<img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="news/COVID Notification June, 2020.pdf"target="_blank">COVID Notification June 3, 2020<img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/safety_team.jpg"target="_blank">COVID-19 Safety Protocol and Monitoring Team of UET Peshawar<img src="images/new1.gif"></a></p>
+<p align="center">
+<a href="news/reporting_cell.jpg"target="_blank">COVID-19 Reporting Cell of UET Peshawar<img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/ONLINE PAPERS RECHECKING FORM SUBMISSION MANUAL.pdf"target="_blank">Online Papers Rechecking Form Submission Manual<img src="images/new1.gif"></a></p>
+<p align="center">
+<a href="news/ogdcl.pdf"target="_blank">OGDCL Scholarship(Last date 09-06-2020) <img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="corona/leave-1.jpg"target="_blank">UET Peshawar, its remote Campuses and Hostels will remain closed till 31-05-2020<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="Spring-2020.php">Download Semester Fee Slip's Spring-2020 
+<img src="images/new1.gif"></a></p>
+
+
+
+
+<p align="center">
+<a href="#"target="_blank">76th meeting of the Academic Council of UET Peshawar will be held online on 23rd April 2020 at 10:00 AM under the Chairmanship of Honorable Vice Chancellor, Prof. Dr. Iftikhar Hussain<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="http://enggentrancetest.pk/msc/search.php?pg=2"target="_blank">Online Registration/Admission for Postgraduate Spring 2020(Last Date:22-04-2020)<img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="https://drive.google.com/drive/folders/1v2jYCyYXbllOcRTrst6Oe25t2WGDhVQK?usp=sharing"target="_blank">UET Peshawar and UET Jalozai Campus  show signs of Spring under the "Clean and Green" Compaign amid Covid-19<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSckbwuvgMOSeOf-yFxLG4r_yk9y5UTgjCeTpRy-hkiQAD9t6A/viewform?vc=0&c=0&w=1&usp=mail_form_link"target="_blank">Internet Availability Survey Form: Deadline to Fill: Saturday April 4, 2020(FINAL YEAR STUDENTS ONLY)<img src="images/new1.gif"></a></p
+
+
+<p align="center">
+<a href="http://conn.pec.org.pk/?AspxAutoDetectCookieSupport=1"target="_blank">PEC Online Survey Regarding Internet Connectivity / Bandwidth Issues for Students of Engineering Programs of HEIs <img src="images/new1.gif">
+</a></p>
+
+
+
+
+<p align="center">
+<a href="news/IMP Notice for Internet Users in Hostels.pdf">Important Notice for Internet Users in Hostels
+<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="https://drive.google.com/drive/folders/1IGnfipZISmHtsHIQLX8uMVLndjJAGtgk?usp=sharing"target="_blank">Hostel Dues Slips For The Session 2019-20
+<img src="images/new1.gif"></a></p>
+
+
+
+
+<p align="center">
+<a href="Spring-2020.php">Download Semester Fee Slip's Spring-2020 
+<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="https://drive.google.com/drive/folders/1Bm-R99U5Kg3W_an22zoGt4ks69UrRB76"target="_blank"> Pictures of Convocation 2019  
+<img src="images/new1.gif"></a></p>
+
+
+
+<p align="center">
+<a href="news/DMC Schedule.pdf"target="_blank"> Schedule of Issuing Transcript etc. 
+<img src="images/new1.gif"></a></p>
+
+<p align="center">
+<a href="fall-2019.php">Download Fee Slip Fall-2019 
+<img src="images/new1.gif"></a></p>
+
+########### --> <!-- ################ 
+<p align="center">
+<a href="news/Convocation Call for registration.jpg"target="_blank"> Convocation 2019 Call for Registration
+<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="convocation2019.php"target="_blank"> Online Registration Convocation 2019 
+<img src="images/new1.gif"></a></p>
+
+
+<p align="center">
+<a href="https://drive.google.com/drive/folders/1VGLHQ03eId_-HGGfRC_jl2Itqka7SdRV"target="_blank"> Merit Lists For Various Positions
+<img src="images/new1.gif"></a></p>
+
+
+
+
+########### --> <!-- ################ 
+<p align="center">
+<a href="news/M.Sc & Ph.D Admission Notice Fall 2019.jpg"target="_blank">M.Sc & Ph.D Admission Notice Fall 2019<img src="images/new1.gif"></a></p>
+<hr>
+########### --> 
+    <div id="popupfoot"> <a href="#" style="color:red; font-weight:bold;" class="close agree"> Close Window</a> 
+    </div> 
+   </div> 
+   <div id="mask"></div> 
+  </div> 
+  <script language="javascript">
+$(document).ready(function() {	
+
+var id = '#dialog';
+	
+//Get the screen height and width
+var maskHeight = $(document).height();
+var maskWidth = $(window).width();
+	
+//Set heigth and width to mask to fill up the whole screen
+$('#mask').css({'width':maskWidth,'height':maskHeight});
+
+//transition effect
+$('#mask').fadeIn(500);	
+$('#mask').fadeTo("slow",0.9);	
+	
+//Get the window height and width
+var winH = $(window).height();
+var winW = $(window).width();
+              
+//Set the popup window to center
+$(id).css('top',  winH/2-$(id).height()/2);
+$(id).css('left', winW/2-$(id).width()/2);
+	
+//transition effect
+$(id).fadeIn(2000); 	
+	
+//if close button is clicked
+$('.window .close').click(function (e) {
+//Cancel the link behavior
+e.preventDefault();
+
+$('#mask').hide();
+$('.window').hide();
+});
+
+//if mask is clicked
+$('#mask').click(function () {
+$(this).hide();
+$('.window').hide();
+});
+	
+});
+
+</script> 
+  <div class="rslides_container clear"> 
+   <ul class="rslides clear" id="rslides"> 
+    <li><img src="images/slider/26.jpg" alt=""></li> 
+    <li><img src="images/slider/29.jpg" alt=""></li> 
+    <li><img src="images/slider/30.jpg" alt=""></li> 
+    <li><img src="images/slider/27.jpg" alt=""></li> 
+    <li><img src="images/slider/28.jpg" alt=""></li> 
+    <li><img src="images/slider/25.jpg" alt=""></li> 
+    <li><img src="images/slider/24.jpg" alt=""></li> 
+    <li><img src="images/slider/22.jpg" alt=""></li> 
+    <li><img src="images/slider/20.jpg" alt=""></li> 
+    <li><img src="images/slider/21.jpg" alt=""></li> 
+    <li><img src="images/slider/9.jpg" alt=""></li> 
+   </ul> 
+  </div> 
+  <div class="clear"></div>  
+  <div class="wrapper row1"> <!-- content --> 
+   <div class="wrapper row3"> 
+    <main class="hoc container clear"> <!-- main body --> 
+     <div class="content two_third first"> 
+      <article class="push20 clear"> 
+       <h1>Vice Chancellor's Message</h1> 
+       <img class="imgl borderedbox inspace-5" src="images/vc2.jpg" alt=""> 
+       <p align="justify">By virtue of its decades-long legacy of being a distinguished public sector engineering university at the National and International level, I feel proud to lead an institution, which is my alma mater. The admissions process for the new academic session (2020-21) has just started after undergoing a complete revamping from a manual to an online operation. It may pose challenges for aspiring candidates who would need to be vigilant and well versed in online submission processes. Rest assured, we are taking all the necessary steps needed to assist you and to ensure that the process goes through seamlessly. <br> <br> </p>
+       <p align="right"><a class="btn" href="vcwelcome.php">Read More »</a></p> 
+      </article> 
+      <hr> 
+      <br> 
+      <div class="divider2"></div> 
+      <ul class="nospace push50 clear"> 
+       <li class="one_third first"> 
+        <article> 
+         <div class="push20">
+          <a href="http://www.enggentrancetest.pk/" target="_blank"><img src="images/admission1.gif" alt=""></a>
+         </div><a href="http://www.enggentrancetest.pk/" target="_blank"> <br> </a>
+         <h2 class="nospace font-x1"><a href="http://www.enggentrancetest.pk/" target="_blank"></a><a href="http://www.enggentrancetest.pk/" target="_blank"><b>Admissions</b></a></h2> The Directorate of Admissions is responsible for the student admissions information; provides specific and general information <a href="http://www.enggentrancetest.pk/" target="_blank"><br>Read More »</a> 
+        </article> </li> 
+       <li class="one_third"> 
+        <article> 
+         <div class="push20">
+          <a href="dept&amp;fac.php"></a>
+          <img src="images/fac&amp;deptt.gif" alt="">
+         </div> 
+         <br> 
+         <h2 class="nospace font-x1"><a href="dept&amp;fac.php"><b>Departments &amp; Faculty</b></a></h2> There are many disciplines at University of Engineering and Technology for students to choose from. These are supported by well <a href="dept&amp;fac.php"><br>Read More »</a> 
+        </article> </li> 
+       <li class="one_third"> 
+        <article> 
+         <div class="push20">
+          <a href="research&amp;development.php"></a>
+          <img src="images/research.jpg" alt="">
+         </div> 
+         <br> 
+         <h2 class="nospace font-x1"><a href="research&amp;development.php"><b>Research &amp; Development</b></a></h2> At UET, Peshawar we recognize the singular importance of research, and hence are playing a vital role in R&amp;D since 1990. <a href="research&amp;development.php"><br>Read More »</a> 
+        </article> </li> 
+      </ul> 
+      <br> 
+      <hr> 
+      <br> 
+      <div class="divider2"></div> 
+      <article class="one_half push30 first"> 
+       <div class="push15">
+        <a href="library.php" title="Library"></a>
+        <img src="images/library.jpg" alt="">
+       </div> 
+       <br> 
+       <h2 class="nospace font-x1"><a href="library.php"><b>Library</b></a></h2> The University Library contains one of the greatest collections of latest books and manuscripts related to various engineering and computing disciplines. The Library also offers facilities to students to access <a href="library.php">Read More »</a>
+       <br>
+       <br>
+       <br> 
+      </article> 
+      <article class="one_half push30"> 
+       <div class="push15">
+        <a href=" http://researcherslinks.com/journal/Journal-of-Engineering-and-Applied-Sciences/31" target="_blank" title="Journal of Engineering &amp; Applied Sciences"></a> 
+        <img src="images/JEAS.gif" alt="">
+       </div> 
+       <br> 
+       <h2 class="nospace font-x1"><a href="http://researcherslinks.com/journal/Journal-of-Engineering-and-Applied-Sciences/31 " target="_blank"><b>JEAS</b></a></h2> The Journal of Engineering &amp; Applied Sciences (JEAS) is a bi-annual research journal published by the University of Engineering &amp; Technology, Peshawar, Pakistan. It is a peer-reviewed journal, publishing 
+       <footer class="read-more">
+        <a href=" http://researcherslinks.com/journal/Journal-of-Engineering-and-Applied-Sciences/31" target="_blank">Read More »</a>
+       </footer> 
+      </article> 
+      <article class="one_half push30 first"> 
+       <div class="push15">
+        <a href="itc.php" title="IT Centre"></a>
+        <img src="images/infomgt.png" alt="">
+       </div> 
+       <br> 
+       <h2 class="nospace font-x1"><a href="itc.php"><b>IT Centre</b></a></h2> Undoubtedly, online services have become most important resources in educational institutions &amp; research organizations. Over the last few years, not only active users of the network facilities have 
+       <footer class="read-more">
+        <a href="itc.php">Read More »</a>
+       </footer> 
+      </article> 
+      <article class="one_half push30"> 
+       <div class="push20">
+        <a href="cec/index.html" title="CEE Center" target="_blank"></a>
+        <img src="images/CEEC.gif" alt="">
+       </div> 
+       <br> 
+       <h2 class="nospace font-x1"><a href="cec/index.html"><b>CEE Center</b></a></h2> The center was developed at UET as an initiative of Higher Education Commission. CEEC has been functioning since December 01, 2008 and has trained almost 300 professional engineers. 
+       <footer class="read-more">
+        <a href="cec/index.html" target="_blank">Read More »</a>
+       </footer> 
+      </article> 
+      <br> <!-- ############ Convocation videos ########### --> 
+      <article class="one_half push30 first"> 
+       <br> 
+       <h2 class="nospace font-x1"><b>Documentary Video </b></h2> <iframe width="380" height="230" src="https://www.youtube.com/embed/TGSmM9tggTU" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
+       <br> <a href="https://www.youtube.com/embed/TGSmM9tggTU" target="_blank"><em>Click here to view in full screen</em></a> 
+      </article> 
+      <br> 
+      <article class="one_half push30"> 
+       <br> 
+       <h2 class="nospace font-x1"><b>Happy Independence Day</b></h2> <iframe width="380" height="230" src="https://www.youtube.com/embed/qyzFm4xktl0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> 
+       <br> <a href="https://youtu.be/qyzFm4xktl0" target="_blank"><em>Click here to view in full screen</em></a> 
+      </article> 
+     </div> <!-- ############# 
+
+<article class="one_half push30">
+<br>
+<h2 class="nospace font-x1"><b>Convocation</b></a></h2>
+<iframe width="380" height="230" src="https://www.youtube.com/embed/-BSHc4pF04w" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<br>
+ <a href="https://www.youtube.com/embed/rseq3V0qvm8"target="_blank"><em>Click here to view in full screen</em></a>
+</article>
+</div>
+
+################ --> <!-- ##############Right Side BAR ############# --> 
+     <br> <!-- ##################TABS: News and Events############### --> 
+     <div class="one_third"> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; News and Events</b>
+       </div> 
+       <div class="wrapper row1"> 
+       </div> 
+       <table width="150%" height="300px" border="2" style="background-color:#f1f1f1"> 
+        <tbody>
+         <tr> 
+          <td>
+           <marquee onmouseover="this.stop();" style="BORDER-RIGHT: #fff 1px solid; PADDING-RIGHT: 4px; BORDER-TOP: #fff 1px solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; MARGIN: 0px; BORDER-LEFT: #fff 1px solid; PADDING-TOP: 3px; BORDER-BOTTOM: #fff 1px solid; HEIGHT: 340px;" onmouseout="this.start();" scrollamount="2" scrolldelay="60" direction="up"> <!-- ################################################################################################################## --> 
+            <img src="images/new.gif"> <a href="news/Academic-Calendar-2021-22.jpg" target="_blank">Academic Calendar 2021-22</a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="Fall-2021.php" target="_blank">Semester Fee Fall-2021</a>
+            <br> 
+            <hr> 
+            <li class="one_quarter first"><a href="" target="_blank" title=" result/><img src=" images annualreport2018-20.png alt=""></a></li> 
+            <img src="images/new.gif"> <a href="news/CEEC 13-07-2021 .jpg" target="_blank">CEEC Offers Professional Courses</a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="result/
+B.Tech 1st Semester Fall 2020 Result.pdf" target="_blank"> B.Tech 1st Semester Fall 2020 Result</a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="result/B.Tech3rd&amp;FinalYearSupplyExam2019&amp;AnnualExam2020.pdf" target="_blank">B.Tech 3rd &amp; Final Year Supply Exam 2019 &amp; Annual Exam 2020 Result</a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="https://drive.google.com/file/d/1ySmb4A-Ss5P1YLZbAnNDXWDQYaaJKS3e/view?usp=sharing" target="_blank">Hostel Fee Structure Fall 2020</a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="https://drive.google.com/drive/folders/1yHrcx6fU8n3yxBtarONYyk_Z6QsjB0kZ?usp=sharing" target="_blank"> Technical Evaluation Reports UET Jalozai Campus </a>
+            <br> 
+            <hr> 
+            <img src="images/new.gif"> <a href="smartcampus.php" target="_blank">Smart University Project</a>
+            <br> 
+            <hr> 
+           </marquee> </td> 
+         </tr> 
+        </tbody>
+       </table> 
+      </div> 
+      <br> <!-- ############# Important Links ################ --> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; Important Links</b>
+       </div> 
+       <div class="wrapper row1">
+        <div style="background-color:#EDEDED;"></div> 
+       </div> 
+       <hr> <a class="btn" id="but_margin" type="button" href="http://erp.uetpeshawar.edu.pk:8069/" target="_blank"><img src="images/new1.gif"> <b> UET ERP Login </b></a> <a class="btn" id="but_margin" type="button" href="onlinelectures.php" target="_blank">Online Lectures</a> 
+       <hr> <a class="btn" id="but_margin" type="button" href="grc.php">Grievances Redressal System</a> <a class="btn" id="but_margin" type="button" href="https://turnitin.com/login_page.asp?lang=en_us" target="_blank">turnitin</a> 
+       <hr> <a class="btn" id="but_margin" type="button" href="rules\statutes_2016.pdf" target="_blank"> Statutes</a> <a class="btn" id="but_margin" type="button" href="https://uetpeshawar.rozee.pk/index.php" target="_blank">Career Portal</a> <a class="btn" id="but_margin" type="button" href="conferences.php" target="_blank">Conferences</a> 
+       <hr> <a class="btn" id="but_margin" type="button" href="downloads/UET_PROJECTS.pdf" target="_blank">Project's</a> <a class="btn" id="but_margin" type="button" href="http://ebidding.uetpeshawar.edu.pk\cont_login.php" target="_blank" title="E-Bidding">E-Bidding</a> <a class="btn" id="but_margin" type="button" href="https://www.uetpeshawar.edu.pk/dl.php" target="_blank">Digital Library</a> 
+       <hr> <a class="btn" id="but_margin" type="button" href="news/notifcationchangeofuniversityname.png" target="_blank"> <label for="name"> <span>*</span> Notification Change of University Name </label> </a> 
+       <hr> <a class="btn" id="but_margin" type="button" href="hostelnet.php" target="_blank"> Hostel WiFi</a> <a class="btn" id="but_margin" type="button" href="Handbook/UG Student Handbook 2018-19.pdf " target="_blank" title="Undergraduate Student Handbook 2018-19">UG Handbook</a> <a class="btn" id="but_margin" type="button" href="Handbook/PG Student Handbook 2018-19.pdf" target="_blank" title="Postgraduate Student Handbook 2018-19">PG Handbook</a> 
+       <hr> 
+      </div> 
+      <br> <!-- ########### Situation Vacant ############### --> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; Situation Vacant</b>
+       </div> 
+       <div class="wrapper row1">
+        <div style="background-color:#EDEDED;"></div> 
+       </div> 
+       <hr> 
+       <nav class="sdb_holder"> 
+        <ul> 
+         <li><a href="news/Staff Required (Dr. Tufail Habib) 08-09-2021.jpg" target="_blank"> &nbsp;<i class="fas fa-users"></i> &nbsp;Staff Required (Last date 20-09-2021)</a><img src="images/new.gif"> &nbsp; </li> 
+         <hr> 
+         <li><a href="jobs/NCRA Job Application Form Jan'21.pdf" target="_blank">&nbsp;<i class="fas fa-users"></i> &nbsp;Application Form Employment in NCRA</a></li> 
+         <hr> 
+         <li><a href="jobs/Technical-Staff-Required-for-Project.pdf" target="_blank">&nbsp;<i class="fas fa-users"></i> &nbsp;Technical Staff Required </a> &nbsp; </li> 
+         <hr> 
+         <li><a href="jobs/Positions Vacant (Lecturer Elet) 25-03-2019.jpg" target="_blank">&nbsp;<i class="fas fa-users"></i> &nbsp;Positions Vacant</a></li> 
+         <hr> 
+        </ul> 
+       </nav> 
+      </div> 
+      <br> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; Fall Semester Fee </b>
+       </div> 
+       <div class="wrapper row1">
+        <div style="background-color:#EDEDED;"></div> 
+       </div> 
+       <hr> 
+       <nav class="sdb_holder"> 
+        <ul> 
+         <li><a href="Fall-2021.php" target="_blank"> &nbsp;<i class="fas fa-users"></i> &nbsp;Semester Fee Fall-2021</a><img src="images/new.gif"> &nbsp; </li> 
+         <hr> 
+         <li><a href="Fall-2020.php" target="_blank">&nbsp;<i class="fas fa-users"></i> &nbsp;Semester Fee Fall-2020</a></li> 
+         <hr> 
+         <li><a href="fall-2019.php" target="_blank">&nbsp;<i class="fas fa-users"></i> &nbsp;Semester Fee Fall-2019 </a> &nbsp; </li> 
+         <hr> 
+        </ul> 
+       </nav> 
+      </div> 
+      <br> <!-- ############# Tenders Notices ############### --> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; Tenders Notices</b>
+       </div> 
+       <div class="wrapper row1">
+        <div style="background-color:#EDEDED;"></div> 
+       </div> 
+       <hr> 
+       <nav class="sdb_holder"> 
+        <ul> 
+         <li><a href="tender/Tender Notice DDF 20.10.2021.jpg" target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;Tender Notice - Last Date: 09-11-2021<img src="images/new.gif"> </a></li> 
+         <hr> 
+         <li><a href="Tender/Tender Notice DOW 07-10-2021.jpg" target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;Tender Notice - Last Date: 22-10-2021<img src="images/new.gif"> </a></li> 
+         <hr> 
+         <li><a href="https://drive.google.com/drive/folders/1PY31t4V0E7oHQwv7i79hiojNXZRhU73w?usp=sharing" target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;Tender Documents/Forms<img src="images/new.gif"> </a></li> 
+         <hr> 
+         <li><a href="JalozaiCampusTenders.php" target="_blank">&nbsp;<img src="images/new1.gif"> &nbsp;&nbsp;<b> Jalozai Project Tenders </b> </a></li> 
+         <hr> <!-- #############  
+ <li><a href="https://drive.google.com/drive/folders/1gT0kZZZjBH96CB4hCDiFcvqDT7xtL8Bv?usp=sharing"target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;Technical Reports of Balance Lab Equipment Jalozai Campus <img src="images/new.gif"> </a></a></li>
+<hr>
+
+
+
+
+ <li><a href="tender/Technical Evaluation Report.pdf"target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;Technical Evaluation Report Abbottabad Campus (Concrete & Survey Lab)<img src="images/new.gif"> </a></a></li>
+<hr>
+
+<li><a href="tender/financial_state_abbt.pdf"target="_blank">&nbsp;<img src="images/tendericon.png"> &nbsp;ALL Financial Statement  of Abbottabad Campus </a></a></li>
+<hr>
+ 
+############### --> 
+        </ul> 
+       </nav> 
+      </div> 
+      <br> <!-- ## Newsletters Archive ## --> 
+      <div style="background-color:#EDEDED;"> 
+       <div class="heading_new">
+        <b> &nbsp;&nbsp;&nbsp; Newsletters Archive</b>
+       </div> 
+       <div class="wrapper row1">
+        <div style="background-color:#EDEDED;"></div> 
+       </div> 
+       <hr> 
+       <nav class="sdb_holder"> 
+        <ul> 
+         <li><a href="newsletter/Newsletter_June_2019.pdf" target="_blank"> &nbsp; <i class="fas fa-calendar-alt"></i> &nbsp;Newsletter June 2019</a>&nbsp;<img src="images/new.gif"></li> 
+         <hr> 
+         <li><a href="newsletter/Newsletter_January_2019.pdf" target="_blank"> &nbsp; <i class="fas fa-calendar-alt"></i> &nbsp;Newsletter January 2019</a> </li> 
+         <hr> 
+         <li><a href="newsletter/Newsletter_August_2018.pdf" target="_blank"> &nbsp; <i class="fas fa-calendar-alt"></i> &nbsp;Newsletter August 2018</a> &nbsp;</li> 
+         <hr> 
+         <li><a href="newsletter/Newsletter_September_2017.pdf" target="_blank"> &nbsp; <i class="fas fa-calendar-alt"></i> &nbsp;Newsletter September 2017</a></li> 
+         <hr> 
+         <li><a href="newsletter/Newsletter_August_2016.pdf" target="_blank"> &nbsp; <i class="fas fa-calendar-alt"></i> &nbsp;Newsletter August 2016</a></li> 
+         <hr> 
+        </ul> 
+       </nav> 
+      </div> <!-- ############## END Right Side BAR ############# --> 
+      <div class="clear"></div>  
+     </div> 
+     <div class="wrapper overlay coloured"> 
+      <figure class="hoc clear"> <!-- ################################################################################################ --> 
+       <ul class="nospace group logos"> <!-- ##############
+
+<MARQUEE  onmouseover=this.stop(); onmouseout=this.start(); behavior="alternate" direction="right" scrollAmount=3 scrollDelay=10 >
+
+###################### --> 
+        <li class="one_quarter first"><a href="annual_report/Annual Report 2018-19 &amp; 2019-20.pdf" target="_blank" title=" Annual Report 2018-20"><img src="images/annualreport2018-20.png" alt=""></a></li> 
+        <li class="one_quarter"><a href="/prospectus/UG Prospectus 2021-22 (Final).pdf" title="Prospectus" target="blank"><img src="images/Prospectus2021-22.png" alt=""></a></li> 
+        <li class="one_quarter"><a href="https://cpec-centre.pk/" title="Centre of Excellence CPEC" target="blank"><img src="images/cpec.jpg" alt=""></a></li> 
+        <li class="one_quarter"><a href="https://e5.onthehub.com/WebStore/Welcome.aspx?ws=c463db06-9fc3-e011-ae14-f04da23e67f6&amp;vsro=8#" title="Microsoft for All" target="blank"><img src="images/microsoft.jpg" alt=""></a></li>  
+       </ul> 
+      </figure>
+     </div>  
+    </main>
+   </div> <!-- ########################################      footer          ############################################ --> 
+   <div class="wrapper row1"> 
+    <div class="wrapper row4 bgded overlay" style="background-image:url('images/04.jpg');"> 
+     <footer id="footer" class="hoc clear"> <!-- ################################################################################################ --> 
+      <div class="one_quarter first"> 
+       <h6 class="heading">Quick Links</h6> 
+       <ul class="nospace linklist"> 
+        <li><a href="index.php">Home Page</a></li> 
+        <li><a href="statutes&amp;rules.php">Statutes &amp; Rules</a></li> 
+        <li><a href="scholarships&amp;awards.php">Scholarships &amp; Awards</a></li> 
+        <li><a href="research&amp;development.php" title="Research &amp;  Development">Research &amp; Development</a></li> 
+        <li><a href="clubs&amp;societies.php" title="Clubs &amp; Societies">Clubs &amp; Societies</a></li> 
+        <li><a href="uetcommittee.php">UET Committee's</a></li> 
+        <li><a href="senioritylist.php">Seniority List</a></li> 
+        <li><a href="contactus.php">Contact Us</a></li> 
+       </ul> <!--#######
+      <ul class="faico clear">
+        <li><a class="faicon-facebook" href="#"><i class="fa fa-facebook"></i></a></li>
+        <li><a class="faicon-twitter" href="#"><i class="fa fa-twitter"></i></a></li>
+        </ul>
+###### --> 
+      </div> 
+      <div class="one_quarter"> 
+       <h6 class="heading">Important Links</h6> 
+       <ul class="nospace linklist"> 
+        <li><a href="http://www.hec.gov.pk" title="Higher Education Commission" target="_blank"> HEC</a></li> 
+        <li><a href="http://www.pec.org.pk/" title="Pakistan Engineering Council" target="_blank">PEC</a></li> 
+        <li><a href="https://etea.edu.pk/" title="Educational Testing and Evaluation Agency" target="_blank">ETEA</a></li> 
+        <li><a href="http://www.pcatp.org.pk/" title="Pakistan Council of Architects &amp; Town Planners" target="_blank">PCATP</a></li> 
+        <li><a href="http://www.enggentrancetest.pk/uet/" title="Admissions" target="_blank">Admissions</a></li> 
+        <li><a href="http://cms.nwfpuet.edu.pk" title="CMS Login" target="_blank">CMS Login</a></li> 
+        <li><a href="http://www.digitallibrary.edu.pk/nwfpuet.html" target="_blank">Digital Library</a></li> 
+        <li><a href="usefullinks.php" title="Useful Links" target="_blank">Useful Links</a></li> 
+       </ul> 
+      </div> 
+      <div class="one_quarter"> 
+       <h6 class="heading">Contact Us</h6> 
+       <ul class="nospace linklist"> 
+        <li>University of Engineering &amp; Technology, Jamrud Road Peshawar<br> Khyber Pakhtunkhwa, Pakistan</li> 
+        <li><strong><a>UET Exchange: <br> Tel No.</a></strong> (+92-91)9216796-8 <span class="at"> <br></span><a>Fax No. </a> (+92-91) 9216663 <span class="tweet_time"></span></li> 
+        <li><strong><a>Vice-Chancellor: <br> Tel No.</a></strong> (+92-91) 9222212 <span class="at"><br></span><a>Fax No.</a> (+92-91) 9222213 <span class="tweet_time"></span></li> 
+        <li><strong><a>Registrar: <br> Tel No.</a></strong> (+92-91) 9222215 <br> <span class="at"></span><a href="#">Email:</a> registrar@uetpeshawar.edu.pk <span class="tweet_time"><a href="#"></a></span></li> 
+       </ul> 
+      </div> 
+      <div class="one_quarter"> 
+       <h6 class="heading"> Campus Location</h6> 
+       <form class="rnd5" action="#" method="post"> <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2851.09726968393!2d71.48233591483371!3d34.00235798061944!2m3!1f0! 2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d9172ebe9aaad1%3A0x74de395b0ec3efb!2sUniversity+of+Engineering+and+Technology+Peshawar! 5e1!3m2!1sen!2sus!4v1499079863136" width="280" height="340" frameborder="0" style="border:0" allowfullscreen></iframe> 
+       </form> 
+      </div> 
+     </footer>
+    </div>  
+   </div> <!-- ################################################################################################ --> <!-- ################################################################################################ --> <!-- ################################################################################################ --> 
+   <div class="wrapper row5"> 
+    <div id="copyright" class="hoc clear"> <!-- ################################################################################################ --> 
+     <p class="fl_left">Copyright © 2018 - <a href="downloads/Naeem_Ullah_Khan-CV.pdf" target="_blank">Developed by Naeem Ullah Khan - IT Centre - University of Engineering &amp; Technology, Peshawar.</a></p> 
+     <p class="fl_right">All Rights Reserved. </p>
+     <p class="fl_right"><a href="http://info.flagcounter.com/LUjU"><img src="//s05.flagcounter.com/mini/LUjU/bg_232323/txt_919191/border_232323/flags_0/" alt="Flag Counter" border="0"></a> <!-- ################################################################################################ --> </p>
+    </div> 
+   </div> <!-- ################################################################################################ --> <a id="backtotop" href="#top"><i class="fa fa-chevron-up"></i></a> <!-- JAVASCRIPTS --> 
+   <script src="layout/scripts/jquery.min.js"></script> 
+   <script src="layout/scripts/jquery.backtotop.js"></script> 
+   <script src="layout/scripts/jquery.mobilemenu.js"></script> 
+   <script src="layout/scripts/jquery.flexslider-min.js"></script> 
+   <script src="https://code.jquery.com/jquery-latest.min.js"></script> 
+   <script src="https://code.jquery.com/ui/1.10.1/jquery-ui.min.js"></script> 
+   <script>window.jQuery || document.write('<script src="layout/scripts/jquery-latest.min.js"><\/script>\
+<script src="layout/scripts/jquery-ui.min.js"><\/script>')</script> 
+   <script>jQuery(document).ready(function($){ $('img').removeAttr('width height'); });</script> 
+   <script src="layout/scripts/responsiveslides.js-v1.53/responsiveslides.min.js"></script> 
+   <script src="layout/scripts/jquery-mobilemenu.min.js"></script> 
+   <script src="layout/scripts/custom.js"></script>  
+  </div>
+ </body>
+</html>
